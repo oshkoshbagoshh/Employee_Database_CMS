@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "console.table": "^0.10.0",
-    "inquirer": "^8.2.4",
-    "mysql2": "^3.4.0"
+    "inquirer": "^8.2.7",
+    "mysql2": "^3.9.8"
   }
 }
